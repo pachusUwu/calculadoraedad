@@ -2,6 +2,7 @@
 # Archivo: main.py
 # Resolucion de la Actividad 1 - Entorno Python
 # Estudiante: Ian Quiroga - 5to 3ra
+# GitHub: pachusUwu (nombre visible: IanQuiroga)
 
 
 def es_bisiesto(anio):

@@ -2,6 +2,7 @@
    Archivo: main.cpp
    Resolucion de la Actividad 1 - Entorno C++
    Estudiante: Ian Quiroga - 5to 3ra
+   GitHub: pachusUwu (nombre visible: IanQuiroga)
    Curso: 5to Anio 3ra - E.E.S.T. N.1 "Eduardo Ader" - Vicente Lopez
 */
 

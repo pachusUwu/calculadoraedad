@@ -8,6 +8,8 @@ Revisión integral de lógica y algoritmos implementada en **Python** y **C++**.
 
 Ian Quiroga – 5.º 3.ª
 
+Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 ## Estructura
 
 ```

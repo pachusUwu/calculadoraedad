@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual describe la arquitectura interna, las funciones, los requisitos de compilación y las pautas de mantenimiento de la **Calculadora de Edad**, desarrollada en dos versiones equivalentes: C++ (`proyecto_cpp/main.cpp`) y Python (`proyecto_python/main.py`). Está dirigido a cualquier programador que necesite leer, modificar o ampliar el código.
