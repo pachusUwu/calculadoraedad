@@ -1,7 +1,7 @@
 /* Materia: Laboratorio de Programacion (LPR)
    Archivo: main.cpp
    Resolucion de la Actividad 1 - Entorno C++
-   Grupo: Ian Quiroga, Santino Laudati y Dante Iglesias
+   Estudiante: Ian Quiroga - 5to 3ra
    Curso: 5to Anio 3ra - E.E.S.T. N.1 "Eduardo Ader" - Vicente Lopez
 */
 
@@ -54,8 +54,7 @@ int main()
     int diaA = 8, mesA = 7, anioA = 2026; // Fecha actual para el ejercicio
 
     cout << "=====================================================" << endl;
-    cout << " CALCULADORA DE EDAD DE: Ian Quiroga, Santino Laudati" << endl;
-    cout << "                         y Dante Iglesias" << endl;
+    cout << " CALCULADORA DE EDAD DE: Ian Quiroga - 5to 3ra" << endl;
     cout << "=====================================================" << endl;
 
     cout << "Ingrese Dia, Mes y Anio de nacimiento (separados por espacios): ";

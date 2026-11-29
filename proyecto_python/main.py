@@ -1,7 +1,7 @@
 # Materia: Laboratorio de Programacion (LPR)
 # Archivo: main.py
 # Resolucion de la Actividad 1 - Entorno Python
-# Grupo: Ian Quiroga, Santino Laudati y Dante Iglesias
+# Estudiante: Ian Quiroga - 5to 3ra
 
 
 def es_bisiesto(anio):
@@ -29,8 +29,7 @@ def es_fecha_valida(d, m, a):
 
 # Codigo principal
 print("=====================================================")
-print(" CALCULADORA EN PYTHON DE: Ian Quiroga, Santino Laudati")
-print("                           y Dante Iglesias")
+print(" CALCULADORA EN PYTHON DE: Ian Quiroga - 5to 3ra")
 print("=====================================================")
 
 try:

@@ -40,7 +40,7 @@ calculadoraedad/
 
 El programa sigue un flujo lineal: **entrada → validación → cálculo → salida**.
 
-1. Se muestra el encabezado con los nombres del grupo.
+1. Se muestra el encabezado con el nombre del estudiante.
 2. Se leen día, mes y año de nacimiento.
 3. Si la lectura falla (letras), se informa el error y se termina con código 1.
 4. `esFechaValida()` aplica el filtro de consistencia; si la fecha no existe se termina con código 1.

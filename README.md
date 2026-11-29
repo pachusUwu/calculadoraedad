@@ -4,13 +4,9 @@ Revisión integral de lógica y algoritmos implementada en **Python** y **C++**.
 
 **E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Estudiante
 
-| Integrante | Rol |
-|---|---|
-| Ian Quiroga | Programación C++ / Python y compilación |
-| Santino Laudati | Informe APA v7 y manual del programador |
-| Dante Iglesias | Pruebas, capturas y repositorio Git |
+Ian Quiroga – 5.º 3.ª
 
 ## Estructura
 
