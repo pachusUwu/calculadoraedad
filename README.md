@@ -24,6 +24,8 @@ calculadoraedad/
 
 ## Cómo ejecutar
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `calculadoraedad` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ proyecto_cpp/main.cpp -o proyecto_cpp/calculadoraedad.exe
 .\proyecto_cpp\calculadoraedad.exe

@@ -89,6 +89,8 @@ if (mesA < mesN || (mesA == mesN && diaA < diaN))
 
 # 6. Compilación y ejecución
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `calculadoraedad` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 # C++ (desde la raíz del proyecto)
 g++ proyecto_cpp/main.cpp -o proyecto_cpp/calculadoraedad.exe
